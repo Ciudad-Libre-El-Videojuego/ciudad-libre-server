@@ -1,0 +1,8 @@
+{
+  "name": "ciudad-libre-server",
+  "version": "0.3.0",
+  "description": "Servidor multijugador de Ciudad Libre (WebSocket, sin dependencias)",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" },
+  "engines": { "node": ">=18" }
+}
